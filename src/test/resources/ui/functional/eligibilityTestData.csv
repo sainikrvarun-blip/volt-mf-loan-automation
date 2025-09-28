@@ -1,0 +1,6 @@
+testCaseId,testMethod,pan,mobile
+TC_FUNC_01,testSubmitEligibilityValidPanAndMobile,HJKLA7862W,9876543210
+TC_FUNC_02,testEditDetailFunctionality,HJKLA7862W,9876543210
+TC_FUNC_03,testSubmitButtonDisabledDuringProcessing,ABCDE1234F,9876543210
+TC_FUNC_04,testSubmitEligibilityTrimmedPanAndMobile, HJKLA7862W , 9876543210
+,,

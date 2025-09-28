@@ -32,8 +32,14 @@ public class EnvironmentConfig {
         return instance;
     }
 
-    public String getBaseUrl() {
-        return properties.getProperty("base.url");
+    // API Base URL
+    public String getApiBaseUrl() {
+        return properties.getProperty("api.base.url");
+    }
+
+    // UI Base URL
+    public String getUiBaseUrl() {
+        return properties.getProperty("ui.base.url");
     }
 
     public String getProperty(String key) {
